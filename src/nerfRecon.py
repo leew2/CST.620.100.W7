@@ -1,7 +1,7 @@
 import os
 import imageio
 import numpy as np
-import matplotlib.pyploy as plt
+import matplotlib.pyplot as plt
 
 def getdata():
     # get image

@@ -8,7 +8,7 @@ def gen_3d(model, process_images):
     pred_values = model(test_p).detach().numpy()
 
     point_cloud = o3d.geometry.PointCloud()
-    point_cloud.points = o3d.utility.Vector3dVector(test_points.numpy())
+    point_cloud.points = o3d.utility.Vector3dVector(test_p.numpy())
 
     o3d.visualization.draw_geometries([point_cloud])
 
@@ -16,7 +16,7 @@ def gen_3d(model, process_images):
     
     
 def evaluated(process_images):
-    ground_true_image = process_images[0]
+    ground_truth_image = process_images[0]
     predicted_image = process_images[1]
 
     psnr_value = compute_psnr(ground_truth_image, predicted_image)
