@@ -31,5 +31,5 @@ def train(model, dataset, epochs):
         dataset = dataset.cpu()
         torch.cuda.empty_cache() # in case there is any leftover
 
-
+    return model
 
